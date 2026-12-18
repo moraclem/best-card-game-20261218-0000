@@ -1,10 +1,10 @@
 # Orbital Dockyard — 112 Cards, 8 Rivals, 28 Combos, Draft Between Duels
 
-![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)
-![rank](https://make.fun/badge/best-card-game-20261218-0000/moraclem/best-card-game-20261218-0000/rank.svg)
-![reward](https://make.fun/badge/best-card-game-20261218-0000/moraclem/best-card-game-20261218-0000/reward.svg)
+[![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/moraclem/best-card-game-20261218-0000/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/moraclem/best-card-game-20261218-0000/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 
-Entered in the make.fun bounty: https://make.fun/c/best-card-game-20261218-0000
+Entered in the make.fun bounty: [Best Card Game bounty on make.fun](https://make.fun/bounty/best-card-game-20261218-0000) — https://make.fun/bounty/best-card-game-20261218-0000
 
 A complete card game set in an orbital dockyard. You duel 8 rival dockmasters
 in a campaign ladder, reading each rival's telegraphed intent a turn ahead and
